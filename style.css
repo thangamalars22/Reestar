@@ -1,0 +1,74 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.header{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+ul,li{
+    display: inline-block;
+    margin: 2px;
+}
+li{
+    color: gray;
+    cursor: pointer;
+}
+.box{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    width: 220px;
+    margin: 20px;
+}
+.product{
+    text-align: center;
+}
+h2{
+    background-color: black;
+    color: white;
+    display: inline;
+}
+h2{
+   cursor: pointer;
+}
+.content{
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 100px;
+}
+.content h2{
+    margin-bottom: 20px;
+}
+.content form{
+    display: inline-block;
+    
+}
+.contact label{
+    display: inline-block;
+    width:60px;
+    text-align: left;
+    padding: 20px;
+}
+.contact input{
+    padding: 5px;
+    width: 200px;
+    margin:60%;
+
+}
+    
+.sendbar{
+    width: 100%;
+    padding: 10px;
+    background-color: yellow;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.sendbar:hover{
+    background: gold;
+}
